@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1>Quản Lý Học Bạ</h1>
+    <form method="POST" action="/them_hoc_sinh"> <!-- Liên kết route -->
+        <input type="text" name="sdt_gmail_hs" placeholder="SĐT / Gmail học sinh">
+        <button type="submit" class="btn btn-primary">Thêm Học Sinh</button>
+    </form>
+    <h2>Nhập Điểm & Nhận Xét</h2>
+    <select name="mon_hoc">
+        <option>Toán</option>
+        <option>Ngữ Văn</option>
+        <!-- Các môn khác -->
+    </select>
+    <!-- Fields cho điểm: thường xuyên, giữa kì I, v.v. -->
+    <input type="number" name="diem_thuong_xuyen" placeholder="Điểm thường xuyên">
+    <!-- ... -->
+    <textarea name="loi_phe" placeholder="Lời phê"></textarea>
+    <button type="submit" class="btn btn-primary">Lưu</button>
+</div>
+{% endblock %}

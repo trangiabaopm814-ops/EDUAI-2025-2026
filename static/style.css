@@ -1,0 +1,9 @@
+body { background: #f0f0f0; font-family: Arial, sans-serif; }
+.btn { transition: all 0.3s; }
+.btn:hover { transform: scale(1.05); box-shadow: 0 0 10px rgba(0,0,0,0.2); }
+/* Fade-in */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.container { animation: fadeIn 1s; }
+/* Glow for logo */
+.logo { animation: glow 2s infinite; }
+@keyframes glow { 0% { text-shadow: 0 0 5px #fff; } 50% { text-shadow: 0 0 20px #fff; } 100% { text-shadow: 0 0 5px #fff; } }

@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1>Cài Đặt</h1>
+    <h2>Thông Tin Cá Nhân</h2>
+    <form method="POST" action="/cap_nhat_thong_tin">
+        <input type="text" name="ho_ten" placeholder="Họ và tên">
+        <!-- Các field khác: SĐT, Gmail, v.v. -->
+        <button type="submit" class="btn btn-primary">Cập Nhật</button>
+    </form>
+    <h2>Bảo Mật</h2>
+    <form method="POST" action="/doi_mat_khau">
+        <input type="password" name="mat_khau_cu" placeholder="Mật khẩu cũ">
+        <input type="password" name="mat_khau_moi" placeholder="Mật khẩu mới">
+        <button type="submit" class="btn btn-primary">Đổi</button>
+    </form>
+    <h2>Giao Diện</h2>
+    <select name="giao_dien">
+        <option>Sáng</option>
+        <option>Tối</option>
+        <!-- Các option khác -->
+    </select>
+    <button onclick="apDungGiaoDien()" class="btn btn-primary">Áp Dụng</button>
+</div>
+<script>
+function apDungGiaoDien() {
+    alert('Giao diện đang áp dụng realtime... (Placeholder CSS switch)');
+}
+</script>
+{% endblock %}

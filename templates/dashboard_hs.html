@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1 class="logo">Dashboard Học Sinh</h1>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Xem Học Bạ</h5>
+                    <a href="/xem_hoc_ba" class="btn btn-primary">Xem Điểm</a> <!-- Thêm route riêng nếu cần -->
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Xem Lời Phê</h5>
+                    <a href="/xem_loi_phe" class="btn btn-primary">Xem Nhận Xét</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Xem Bài Tập</h5>
+                    <a href="/xem_bai_tap" class="btn btn-primary">Xem & Nộp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Gia Sư AI</h5>
+                    <button class="btn btn-primary" onclick="giaSuAI()">Hỗ Trợ Học Tập</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+function giaSuAI() {
+    alert('Gia sư AI: Giải thích bài tập... (Placeholder: Phân tích lời phê và gợi ý cải thiện)');
+}
+</script>
+{% endblock %}

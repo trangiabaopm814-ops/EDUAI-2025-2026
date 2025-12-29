@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1>Mini Games</h1>
+    <ul class="list-group">
+        <li class="list-group-item"><a href="#" onclick="xoayVongMayMan()">Xoay Vòng May Mắn</a></li>
+        <li class="list-group-item"><a href="#" onclick="bomNoHenGio()">Bom Nổ Hẹn Giờ</a></li>
+        <!-- Các game khác -->
+    </ul>
+</div>
+<script>
+// Từ script.js trước
+function xoayVongMayMan() {
+    let danhSach = ['HS1', 'HS2', 'HS3']; // Placeholder danh sách
+    randomHocSinh(danhSach);
+}
+function bomNoHenGio() {
+    startBom(0, 1, 0); // 1 phút
+}
+</script>
+{% endblock %}

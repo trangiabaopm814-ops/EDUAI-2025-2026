@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1 class="logo">Dashboard Giáo Viên</h1> <!-- Logo với glow animation -->
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Mini Games</h5>
+                    <a href="/mini_games" class="btn btn-primary">Chơi Ngay</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Quản Lý Học Bạ</h5>
+                    <a href="/quan_ly_hoc_ba" class="btn btn-primary">Quản Lý</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Giao Bài Tập</h5>
+                    <a href="/giao_bai_tap" class="btn btn-primary">Giao Bài</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Tài Liệu / Kho Kiến Thức</h5>
+                    <a href="#" class="btn btn-primary">Truy Cập</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">AI Hỗ Trợ</h5>
+                    <button class="btn btn-primary" onclick="aiHoTro()">Hỗ Trợ AI</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Cài Đặt</h5>
+                    <a href="/cai_dat" class="btn btn-primary">Cài Đặt</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+function aiHoTro() {
+    alert('AI đang hỗ trợ... (Placeholder: Kết nối với Cốc Cốc Học Tập)');
+}
+</script>
+{% endblock %}

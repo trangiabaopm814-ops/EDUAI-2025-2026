@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1>Giao Bài Tập</h1>
+    <form method="POST" action="/giao_bai"> <!-- Liên kết route -->
+        <select name="lop">
+            <option>Chọn lớp</option>
+        </select>
+        <input type="text" name="bai_tap" placeholder="Môn; Tên sách; Bài ? (Ví dụ: Toán; Kết nối tri thức; Bài 5)">
+        <button type="button" class="btn btn-secondary" onclick="aiGoiY()">AI Gợi Ý</button>
+        <button type="submit" class="btn btn-primary">Giao Bài</button>
+    </form>
+</div>
+<script>
+function aiGoiY() {
+    // Placeholder: Giả lập fetch API từ Cốc Cốc Học Tập
+    fetch('/api/ai_goi_y', { method: 'POST' })  // Giả lập endpoint
+        .then(response => response.json())
+        .then(data => alert('AI gợi ý: ' + data.bai_tap))
+        .catch(() => alert('AI đang tìm bài tập phù hợp... (Placeholder)'));
+}
+</script>
+{% endblock %}

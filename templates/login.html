@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <h1>Đăng nhập</h1>
+    <form method="POST">
+        <input type="text" name="sdt_gmail" placeholder="SĐT / Gmail" required>
+        <input type="password" name="mat_khau" placeholder="Mật khẩu" required>
+        <button type="submit" class="btn btn-primary">Đăng nhập</button>
+    </form>
+    <a href="/register">Đăng ký</a>
+    <a href="#">Quên mật khẩu?</a>
+</div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h1 class="logo">Dashboard Hiệu Trưởng</h1>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Xem Tài Khoản Trường</h5>
+                    <a href="/xem_tai_khoan_truong" class="btn btn-primary">Xem & Quản Lý</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Gửi Thông Báo</h5>
+                    <form method="POST" action="/gui_thong_bao"> <!-- Liên kết route -->
+                        <textarea name="thong_bao" placeholder="Soạn thông báo"></textarea>
+                        <select name="nguoi_nhan">
+                            <option>Giáo Viên</option>
+                            <option>Học Sinh</option>
+                        </select>
+                        <button type="submit" class="btn btn-primary">Gửi</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

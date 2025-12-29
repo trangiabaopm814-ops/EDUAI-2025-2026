@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <h1>Đăng ký</h1>
+    <form method="POST">
+        <select name="vai_tro" onchange="showForm(this.value)">
+            <option value="giao_vien">Giáo viên</option>
+            <option value="hoc_sinh">Học sinh</option>
+            <!-- Thêm options khác -->
+        </select>
+        <!-- Các field ẩn, show bằng JS -->
+        <input type="text" name="ho_ten" placeholder="Họ và tên" required>
+        <!-- ... -->
+        <button type="submit">Đăng ký</button>
+    </form>
+</div>
+<script>
+function showForm(vai_tro) {
+    // Logic show/hide fields bằng JS
+}
+</script>
+{% endblock %}
